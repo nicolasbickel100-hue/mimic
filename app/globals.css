@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html, body {
+  background: #FAFAF7;
+  color: #0A0A0A;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Crisp focus ring for keyboard users */
+:focus-visible {
+  outline: 2px solid #1E40AF;
+  outline-offset: 2px;
+}
+
+/* Removes the yellow autofill bg in Chrome */
+input:-webkit-autofill {
+  -webkit-box-shadow: 0 0 0 1000px #FAFAF7 inset;
+}
+
+/* Tiny ASCII-ish progress bar used in score reveals */
+.score-bar {
+  font-family: ui-monospace, SFMono-Regular, monospace;
+  letter-spacing: -0.05em;
+}
